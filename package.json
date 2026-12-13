@@ -1,0 +1,7 @@
+{
+  "name":"physics-test",
+  "version":"1.0.0","private":true,"type":"module",
+  "scripts":{"build":"node build.js","start":"node server.js"},
+  "dependencies":{"three":"^0.180.0","katex":"^0.16.25","@fontsource-variable/heebo":"^5.2.0","lucide":"^0.541.0"},
+  "devDependencies":{"esbuild":"^0.25.10"}
+}
